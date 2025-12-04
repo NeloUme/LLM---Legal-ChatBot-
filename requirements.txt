@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+fuzzywuzzy
+python-Levenshtein
+pydantic
+pydantic-settings
+python-dotenv
